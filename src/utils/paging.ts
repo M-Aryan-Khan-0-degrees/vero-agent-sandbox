@@ -15,6 +15,6 @@ export function clampPageSize(requested: number): number {
 export function paginate<T>(items: T[], page: number, pageSize: number): Page<T> {
   const size = clampPageSize(pageSize);
   const start = (page - 1) * size;
-  const slice = items.slice(start, start + size + 1);
+  const slice = items.slice(start, start + size);
   return { items: slice, page, pageSize: size, total: items.length };
 }
