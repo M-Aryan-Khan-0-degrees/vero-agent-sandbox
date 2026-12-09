@@ -1,4 +1,4 @@
-// Catalog: product lookups, creation and stock handling.
+// Catalog service: product lookups, creation and stock handling.
 import { config } from "../config";
 import { db, newId } from "../db/database";
 import type { OrderLine, Product } from "../models/types";

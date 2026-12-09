@@ -1,4 +1,4 @@
-// Reports for the admin area: sales totals, best sellers and stock warnings.
+// Admin reports: sales totals, best sellers and low stock warnings.
 import type { Order, Product } from "../models/types";
 import { sumCents } from "../utils/money";
 import { lowStockProducts } from "./catalogService";
