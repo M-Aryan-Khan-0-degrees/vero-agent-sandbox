@@ -1,4 +1,4 @@
-// In-memory data layer: typed tables, async counters and demo seed data.
+// In-memory data layer: typed tables, async counters and the demo seed data.
 import { randomUUID } from "node:crypto";
 import { hashPassword } from "../auth/credentials";
 import type { Order, Payment, Product, User } from "../models/types";

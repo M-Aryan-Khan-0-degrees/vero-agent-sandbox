@@ -1,4 +1,4 @@
-// A very small SQL-like reader over the in-memory tables.
+// Tiny SQL-like reader over the in-memory tables; use "?" placeholders for outside values.
 // Supported: SELECT * FROM <table> [WHERE <col|'literal'> =|LIKE '<value>' [OR ...]] [ORDER BY <col>]
 // Use "?" placeholders with the params argument for any value that comes from outside.
 import { db } from "./database";

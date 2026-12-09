@@ -1,4 +1,4 @@
-// Tiny structured logger: one JSON line per event.
+// Small structured logger that writes one JSON line per event, filtered by LOG_LEVEL.
 import { config } from "./config";
 
 type Level = "debug" | "info" | "warn" | "error";
