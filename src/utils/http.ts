@@ -1,4 +1,4 @@
-// HTTP helpers shared by the handlers: errors, JSON replies and body parsing.
+// HTTP helpers used by every handler: the error type, JSON replies and body parsing.
 import type { IncomingMessage, ServerResponse } from "node:http";
 
 const MAX_BODY_BYTES = 64 * 1024;

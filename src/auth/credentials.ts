@@ -1,4 +1,4 @@
-// Password hashing and signed session tokens.
+// Password hashing (scrypt) and signed, expiring session tokens (HMAC-SHA256).
 import { createHmac, randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import { config } from "../config";
 import type { Role } from "../models/types";
