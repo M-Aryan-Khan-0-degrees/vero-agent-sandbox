@@ -1,6 +1,7 @@
 // HTTP server: dispatches requests to the router and turns errors into JSON replies.
 import { createServer } from "node:http";
 import type { IncomingMessage, Server, ServerResponse } from "node:http";
+import { registerAccountRoutes } from "./handlers/accountHandlers";
 import { logger } from "./logger";
 import { Router } from "./router";
 import { registerRoutes } from "./routes";
@@ -34,6 +35,7 @@ async function handleRequest(router: Router, req: IncomingMessage, res: ServerRe
 export function createAppServer(): Server {
   const router = new Router();
   registerRoutes(router);
+  registerAccountRoutes(router);
   return createServer((req, res) => {
     void handleRequest(router, req, res);
   });
