@@ -1,4 +1,4 @@
-// Shared domain types for the shop backend.
+// Domain types shared by the services and handlers (users, products, orders, payments).
 
 export type Role = "customer" | "admin";
 

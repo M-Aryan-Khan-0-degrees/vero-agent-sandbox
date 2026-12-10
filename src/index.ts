@@ -1,4 +1,4 @@
-// Entry point: seeds demo data and starts the HTTP server.
+// Entry point: seeds the demo catalog and users, then starts the HTTP server.
 import { config } from "./config";
 import { seedDatabase } from "./db/database";
 import { logger } from "./logger";

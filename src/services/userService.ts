@@ -1,4 +1,4 @@
-// Accounts: registration, login and lookups.
+// Accounts: registration, login and user lookups.
 import { hashPassword, issueToken, verifyPassword } from "../auth/credentials";
 import { db, newId } from "../db/database";
 import type { Role, User } from "../models/types";

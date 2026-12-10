@@ -1,4 +1,4 @@
-// Request guards: read the bearer token and enforce sign-in and admin access.
+// Request guards that read the bearer token and enforce sign-in and admin access.
 import type { IncomingMessage } from "node:http";
 import type { Role } from "../models/types";
 import { HttpError } from "../utils/http";

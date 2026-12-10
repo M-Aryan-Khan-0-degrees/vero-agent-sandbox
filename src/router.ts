@@ -1,4 +1,4 @@
-// A tiny router: exact segments and ":name" parameters.
+// Minimal router: exact path segments plus ":name" parameters, first match wins.
 import type { IncomingMessage, ServerResponse } from "node:http";
 
 export interface RequestContext {
