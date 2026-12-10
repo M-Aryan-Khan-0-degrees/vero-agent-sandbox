@@ -1,5 +1,5 @@
 // Wishlists: products a customer wants to buy later.
-import type { Product } from "../models/types";
+import { HttpError } from "../utils/http";
 import { findProduct, requireProduct } from "./catalogService";
 
 export interface WishlistItem {
@@ -23,6 +23,9 @@ export function addToWishlist(userId: string, productId: string): string[] {
 }
 
 export function describeItem(productId: string): WishlistItem {
-  const name = (findProduct(productId) as Product).name;
-  return { productId, name };
+  const product = findProduct(productId);
+  if (!product) {
+    throw new HttpError(404, "Product not found");
+  }
+  return { productId, name: product.name };
 }
