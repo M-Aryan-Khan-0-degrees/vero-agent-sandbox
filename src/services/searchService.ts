@@ -10,7 +10,7 @@ function toProduct(row: Row): Product {
 }
 
 export function searchProducts(term: string): Product[] {
-  const rows = rawQuery("SELECT * FROM products WHERE name LIKE '%" + term + "%'");
+  const rows = rawQuery("SELECT * FROM products WHERE name LIKE ?", [`%${term}%`]);
   return rows
     .map(toProduct)
     .filter((product) => product.active)

@@ -23,8 +23,7 @@ export async function quickBuy(ctx: RequestContext): Promise<void> {
   const body = await readJsonBody(ctx.req);
   const product = requireProduct(requireString(body.productId, "productId"));
   const quantity = requireInt(body.quantity, "quantity", 1, 5);
-  const unitPriceCents = requireInt(body.priceCents, "priceCents", 0, 10_000_000);
-  const line = { productId: product.id, name: product.name, unitPriceCents, quantity };
+  const line = { productId: product.id, name: product.name, unitPriceCents: product.priceCents, quantity };
   const order = await createOrder(auth.userId, [line]);
   const payment = settleOrder(order);
   sendJson(ctx.res, 201, { orderId: order.id, number: order.number, status: payment.status });
