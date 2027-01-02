@@ -14,6 +14,6 @@ export const config = {
   sessionTtlMs: 8 * 60 * 60 * 1000,
   currency: "USD",
   taxPercent: 5,
-  lowStockThreshold: 5,
+  lowStockThreshold: 10,
   maxPageSize: 50,
 };
